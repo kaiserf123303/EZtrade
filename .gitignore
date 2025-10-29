@@ -1,0 +1,28 @@
+### ASP.NET ignore rules
+bin/
+obj/
+.vs/
+*.user
+*.suo
+*.cache
+*.log
+*.dbmdl
+*.bak
+*.tmp
+packages/
+PublishProfiles/
+.env
+
+# Ignore compiled files
+*.dll
+*.exe
+*.pdb
+
+# Ignore Visual Studio files
+*.user
+*.sln.docstates
+
+# Ignore system files
+Thumbs.db
+desktop.ini
+

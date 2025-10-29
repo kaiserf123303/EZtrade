@@ -1,0 +1,89 @@
+﻿<%@ Master Language="C#" AutoEventWireup="true" CodeBehind="Site.master.cs" Inherits="prjEZtrade.Site" %>
+
+<!DOCTYPE html>
+<html>
+<head runat="server">
+    <meta charset="utf-8" />
+    <title>EZTrade 系統</title>
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+        }
+
+        .layout {
+            display: flex;
+            height: 100vh;
+        }
+
+        .sidebar {
+            width: 200px;
+            background-color: #333;
+            padding-top: 20px;
+            flex-shrink: 0;
+            overflow-y: auto;
+        }
+
+        .sidebar a {
+            display: block;
+            color: white;
+            padding: 10px 20px;
+            text-decoration: none;
+        }
+
+        .sidebar a:hover {
+            background-color: #444;
+        }
+
+        .main-content {
+            flex-grow: 1;
+            padding: 20px;
+            overflow-y: auto;
+            background-color: #fff;
+        }
+    </style>
+
+    <asp:ContentPlaceHolder ID="head" runat="server">
+    </asp:ContentPlaceHolder>
+</head>
+<body>
+    <form id="form1" runat="server">
+        <div class="layout">
+            <div class="sidebar">
+                <a href="Product.aspx">商品列表</a>
+                <a href="BrandList.aspx">品牌管理</a>
+                <a href="StoreLocationList.aspx">門市管理</a>
+                <a href="SupplierList.aspx">供應商列表</a>
+                <a href="CustomerList.aspx">客戶列表</a>
+                <a href="DepartmentList.aspx">部門列表</a>
+                <a href="PurchaseOrderList.aspx">進貨單列表</a>
+                <a href="PurchaseDetailList.aspx">進貨單明細列表</a>
+                <a href="SalesOrderList.aspx">銷貨單列表</a>
+                <a href="SalesDetailList.aspx">銷貨單明細列表</a>
+                <a href="EmployeeList.aspx">員工資料管理</a>
+                <a href="EmployeeSalaryList.aspx">員工薪資管理</a>
+                <a href="ReturnExchangeList.aspx">退換貨單列表</a>
+                <a href="ReturnExchangeDetailList.aspx">退換貨單明細列表</a>
+                <a href="RepairOrderList.aspx">維修列表</a>
+                <a href="RepairDetailList.aspx">維修明細列表</a>
+                <a href="MonthlyReport.aspx">營運報表</a>
+                <a href="RevenueList.aspx">營收項目列表</a>
+                <a href="HotProduct.aspx">熱銷商品列表</a>
+                <a href="SupplierProductQuality.aspx">商品品質監督列表</a>
+                <a href="MonthlyAvgSalesInventoryReport.aspx">月平均銷售庫存管理表</a>
+                <a href="CustomerAnalytics.aspx">客戶分析報表</a>
+                <a href="SalsesReport.aspx">銷售報表</a>
+                <a href="NetProfitReport.aspx">淨利報表</a>
+            </div>
+
+            <div class="main-content">
+                <asp:ContentPlaceHolder ID="MainContent" runat="server" />
+            </div>
+        </div>
+    </form>
+</body>
+</html>
